@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;02-IOC_DI_App/src/main/java/Beams.xml&apos; to &apos;Beamsxml&apos;" description="Rename resource &apos;Beams.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/Beams.xml" name="Beamsxml" stamp="1754299800151" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;02-IOC_DI_App/src/main/java/Beamsxml&apos; to &apos;Beam.xml&apos;" description="Rename resource &apos;Beamsxml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/java/Beamsxml" name="Beam.xml" stamp="1754299815840" updateReferences="true"/>
+</session>
